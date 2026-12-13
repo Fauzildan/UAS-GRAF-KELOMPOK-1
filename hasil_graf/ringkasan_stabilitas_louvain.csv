@@ -1,0 +1,2 @@
+n_seed,resolusi,partisi_unik,ari_median,ari_p5,seed_medoid,Q_medoid,A1 median ARI >= 0.8,A2 persentil-5 ARI >= 0.6,C1 k di 2..6 (semua seed),C2 ukuran minimum >= 3 (semua seed),C3 semua komunitas terhubung (semua seed)
+100,1.0,9,1.0,0.5842973269626601,2,0.26100025205412936,True,False,True,True,True

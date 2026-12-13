@@ -1,0 +1,10 @@
+strategy,n_balapan,gained_med,rel_gained_med,pos_med,rel_pos_med
+1stop_early,585,0.0,0.0,8.0,-1.0
+1stop_mid,561,1.0,0.0,7.0,-1.0
+1stop_late,567,2.0,1.0,9.0,-1.0
+2stop_early,712,1.0,0.0,10.0,1.0
+2stop_mid,707,1.0,0.0,8.0,-1.0
+2stop_late,672,1.0,0.0,8.5,1.0
+3+stop_early,471,1.0,0.0,10.0,1.0
+3+stop_mid,458,1.0,-1.0,10.0,1.0
+3+stop_late,440,1.0,0.0,10.0,1.0

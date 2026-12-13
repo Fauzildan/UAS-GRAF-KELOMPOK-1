@@ -1,0 +1,4 @@
+persentil,ambang,node_utama,node_terpisah,edge,k_min,k_max,Q_median,Q_max,ukuran_min,partisi_unik,ARI_median,ARI_p5,A1,A2,C1,C2,C3
+60,0.852,56,0,616,3,3,0.2149,0.2149,12,3,0.904,0.677,True,True,True,True,True
+75,0.896,53,3,385,3,3,0.261,0.261,11,9,1.0,0.584,True,False,True,True,True
+90,0.94,41,15,153,3,4,0.3159,0.3159,4,3,1.0,0.626,True,True,True,True,True
