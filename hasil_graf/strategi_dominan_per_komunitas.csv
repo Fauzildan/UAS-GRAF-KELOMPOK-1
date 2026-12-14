@@ -1,0 +1,6 @@
+,jumlah_pembalap,strategi_dominan,proporsi_dominan,proporsi_strategi_itu_di_semua
+1,18,2stop_late,0.154,0.132
+2,16,2stop_early,0.195,0.136
+3,11,3+stop_mid,0.198,0.099
+4,4,2stop_late,0.251,0.132
+5,2,3+stop_early,0.2,0.092

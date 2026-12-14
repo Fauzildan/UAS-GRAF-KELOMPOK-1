@@ -1,4 +1,6 @@
-komunitas,n_pembalap,gained_med,positionOrder_med,rel_gained_med,rel_positionOrder_med
-1,25,0.94,10.44,0.05,0.38
-2,19,1.42,11.66,-0.09,0.21
-3,12,1.6,13.18,0.11,0.39
+komunitas,n_pembalap,posisi_finis_rata2,posisi_finis_median,poin_rata2,poin_median,gained_rata2,gained_median,tahun_rata2
+1,18,8.522,8.082,6.875,6.7,0.928,0.777,2021.183
+2,16,12.196,12.422,1.975,1.195,1.524,1.211,2019.162
+3,11,9.914,10.577,4.862,2.327,1.342,1.399,2013.262
+4,4,14.091,14.83,1.438,0.561,1.923,1.682,2011.562
+5,2,14.479,14.479,0.19,0.19,2.051,2.051,2019.918
